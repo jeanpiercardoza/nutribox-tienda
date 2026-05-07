@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutri-Box | Snacks Saludables</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section id="auth-screen" class="auth-visual-wrapper">
+        <div class="auth-overlay">
+            <div class="auth-card-modern">
+                <div class="auth-info">
+                    <h1 class="logo-main">NUTRI<span>BOX</span></h1>
+                    <p>Alimentación funcional para tu ritmo de vida.</p>
+                </div>
+                
+                <div class="auth-tabs">
+                    <button id="tab-login" class="active" onclick="switchAuth('login')">Entrar</button>
+                    <button id="tab-register" onclick="switchAuth('register')">Unirme</button>
+                </div>
+
+                <form id="form-login" class="auth-form-ui">
+                    <input type="email" id="l-email" placeholder="Email" required>
+                    <input type="password" id="l-pass" placeholder="Contraseña" required>
+                    <button type="submit" class="btn-glow">Iniciar Sesión</button>
+                </form>
+
+                <form id="form-register" class="auth-form-ui" style="display: none;">
+                    <input type="text" id="r-name" placeholder="Tu Nombre" required>
+                    <input type="email" id="r-email" placeholder="Tu Email" required>
+                    <input type="password" id="r-pass" placeholder="Crea tu clave" required>
+                    <button type="submit" class="btn-glow">Registrarme</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div id="main-app" style="display: none;">
+        <header class="main-header">
+            <div class="nav-container">
+                <div class="logo-small">Nutri<span>Box</span></div>
+                <div class="nav-actions">
+                    <span id="admin-indicator" class="badge-admin" style="display:none;">ADMIN</span>
+                    <button onclick="location.reload()" class="btn-logout"><i class="fas fa-power-off"></i></button>
+                </div>
+            </div>
+        </header>
+
+        <main id="user-view" style="display:none;">
+            <section class="store-hero">
+                <h2>Elige tu dosis de energía</h2>
+                <p>Snacks piuranos 100% naturales, sin aditivos.</p>
+            </section>
+            
+            <div class="container">
+                <div id="products-grid" class="products-premium-grid">
+                    </div>
+            </div>
+        </main>
+
+        <section id="admin-view" style="display: none;" class="admin-panel">
+            <div class="container">
+                <div class="admin-glass-card">
+                    <h2>Gestión de Inventario</h2>
+                    <div class="admin-form">
+                        <input type="text" id="p-name" placeholder="Nombre (Ej: Mix Familiar)">
+                        <input type="number" id="p-price" placeholder="Precio S/">
+                        <button class="btn-glow">Publicar Snack</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

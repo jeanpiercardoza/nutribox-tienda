@@ -1,0 +1,72 @@
+:root {
+    --primary: #2d5a27;
+    --secondary: #1e3d1a;
+    --accent: #f39c12;
+    --white: #ffffff;
+    --shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+/* Fondo con imagen para el login */
+.auth-visual-wrapper {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1353&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.auth-overlay {
+    height: 100%; width: 100%;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+    display: flex; align-items: center; justify-content: center;
+}
+
+.auth-card-modern {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 50px; border-radius: 40px;
+    width: 100%; max-width: 420px; text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.logo-main { font-size: 3rem; font-weight: 800; color: var(--primary); }
+.logo-main span { color: var(--accent); }
+
+/* Inputs y Botones */
+input {
+    width: 100%; padding: 15px; margin: 10px 0;
+    border-radius: 15px; border: 1px solid #eee; background: #f9f9f9;
+}
+
+.btn-glow {
+    width: 100%; padding: 15px; border: none; border-radius: 15px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white; font-weight: bold; cursor: pointer; transition: 0.3s;
+}
+
+.btn-glow:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(45,90,39,0.3); }
+
+/* Grid de Productos Premium */
+.products-premium-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; padding: 50px 0;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: 30px; padding: 30px;
+    text-align: center; transition: 0.4s;
+    box-shadow: var(--shadow);
+}
+
+.product-card:hover { transform: scale(1.05); }
+
+.price-tag { font-size: 1.8rem; font-weight: 800; color: var(--primary); display: block; margin: 15px 0; }
+
+.store-hero {
+    background: var(--primary); color: white;
+    padding: 80px 5%; text-align: center;
+    border-radius: 0 0 50px 50px;
+}
